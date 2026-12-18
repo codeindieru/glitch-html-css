@@ -58,3 +58,8 @@ main {
   min-height: 100vh;
   padding: 0 4%;
 }
+
+img {
+  align-self: flex-end;
+  max-width: 47vh;
+}
