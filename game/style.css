@@ -11,4 +11,6 @@ a {
 
 .signal {
   color: #ff92cc;
+  border-left: 3px solid currentColor;
+  padding-left: 12px;
 }
