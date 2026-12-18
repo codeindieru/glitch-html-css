@@ -1,0 +1,15 @@
+.online {
+  background-image: url("img/login.png");
+}
+
+.offline {
+  background-image: url("img/disconnect.png");
+}
+
+.rhythm {
+  background-image: url("img/cyberpunk-room.png");
+}
+
+.free {
+  background-image: url("img/login.png");
+}
