@@ -105,3 +105,8 @@ nav a:focus-visible {
   outline: 3px solid white;
   outline-offset: 3px;
 }
+
+@keyframes knock {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(6px); }
+}
