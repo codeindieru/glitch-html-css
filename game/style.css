@@ -30,6 +30,10 @@ h1 {
   background-image: url("img/cyberpunk-room.png");
 }
 
+.lost {
+  background-image: url("img/disconnect.png");
+}
+
 body {
   background-size: cover;
   background-position: center;
