@@ -1,4 +1,6 @@
 body {
-  background-color: black;
-  color: white;
+  margin: 0;
+  background-color: #080d1c;
+  color: #eef4ff;
+  font: 18px/1.5 system-ui, sans-serif;
 }
