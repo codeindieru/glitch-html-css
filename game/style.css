@@ -9,8 +9,19 @@ a {
   color: #71ffe1;
 }
 
+section {
+  background-color: #080d1cef;
+  padding: 24px;
+  max-width: 540px;
+}
+
 .signal {
   color: #ff92cc;
   border-left: 3px solid currentColor;
   padding-left: 12px;
+}
+
+h1 {
+  margin: 0;
+  line-height: 1.1;
 }
