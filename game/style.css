@@ -90,4 +90,7 @@ nav {
 nav a {
   padding: 10px 14px;
   border: 2px solid currentColor;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.18s, color 0.18s;
 }
