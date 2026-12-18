@@ -86,3 +86,8 @@ nav {
     width: 60%;
   }
 }
+
+nav a {
+  padding: 10px 14px;
+  border: 2px solid currentColor;
+}
