@@ -63,3 +63,20 @@ img {
   align-self: flex-end;
   max-width: 47vh;
 }
+
+@media (max-width: 760px) {
+  main {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 20px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  img {
+    align-self: center;
+    width: 60%;
+  }
+}
