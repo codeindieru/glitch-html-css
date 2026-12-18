@@ -4,3 +4,7 @@ body {
   color: #eef4ff;
   font: 18px/1.5 system-ui, sans-serif;
 }
+
+a {
+  color: #71ffe1;
+}
