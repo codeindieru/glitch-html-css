@@ -30,6 +30,10 @@ h1 {
   background-image: url("img/cyberpunk-room.png");
 }
 
+.escape {
+  background-image: url("img/login.png");
+}
+
 .lost {
   background-image: url("img/disconnect.png");
 }
