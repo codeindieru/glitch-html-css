@@ -203,3 +203,31 @@ audio { color-scheme: dark; margin-top: 0; }
   section { width: 41%; margin-left: 4%; }
   nav a { padding-inline: .9em; }
 }
+
+@media (max-width: 900px), (max-aspect-ratio: 6/5) {
+  main { flex-direction: column; align-items: stretch; }
+  main::before {
+    position: relative;
+    flex-shrink: 0;
+    height: min(83vw, 44svh);
+    min-height: min(60vw, 320px);
+    background:
+      linear-gradient(0deg,#030914,transparent 23%),
+      var(--frame) var(--portrait) / cover no-repeat;
+  }
+  section {
+    width: auto;
+    margin: -1.6em 6% 0;
+    padding: 0 0 38px;
+    font-size: clamp(16px, 2.45vw, 19px);
+  }
+  h1, .room h1 {
+    font-size: clamp(34px, 10.1vw, 78px);
+    margin-bottom: .35em;
+  }
+  .room h1 { font-size: clamp(38px, 12.5vw, 90px); }
+  p { margin: .68em 0; }
+  nav { gap: 10px; margin-top: 1.15em; }
+  nav a { flex-grow: 1; padding-inline: .78em; min-height: 20px; }
+  details { margin-top: 7px; }
+}
