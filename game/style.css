@@ -116,4 +116,8 @@ nav a:focus-visible {
   }
 }
 
-.signal { animation: knock 2s; }
+@media (prefers-reduced-motion: no-preference) {
+  .signal {
+    animation: knock 2s 0.6s;
+  }
+}
