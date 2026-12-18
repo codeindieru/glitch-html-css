@@ -1,0 +1,27 @@
+img {
+  align-self: flex-end;
+  max-width: 47vh;
+}
+
+nav {
+  /* 1. Включи Flexbox для ряда ссылок. */
+  /* 2. Разреши перенос ссылок на следующую строку. */
+  gap: 12px;
+}
+
+@media (max-width: 760px) {
+  main {
+    /* 3. Поменяй направление на колонку. */
+    justify-content: flex-start;
+    padding-top: 20px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  img {
+    align-self: center;
+    width: 60%;
+  }
+}
