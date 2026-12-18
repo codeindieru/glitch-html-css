@@ -30,6 +30,13 @@ h1 {
   background-image: url("img/cyberpunk-room.png");
 }
 
+body {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
 img {
   width: 35%;
   height: auto;
