@@ -1,0 +1,14 @@
+audio {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin-top: 8px;
+}
+
+summary {
+  cursor: pointer;
+}
+
+details {
+  margin-top: 20px;
+}
