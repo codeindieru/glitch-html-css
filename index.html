@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Глитч в Сети — HTML и CSS с нуля</title>
+<style>
+*{box-sizing:border-box}
+body{background:#040b13;color:#eef6fa;margin:0;font:18px/1.53 system-ui,sans-serif}
+main{width:min(980px,90%);margin:auto}
+header{background:linear-gradient(90deg,#030a13 0%,#030a13b8 31%,transparent 55%),url("lesson-10/result/art/room.png") 59% 29%/cover}
+header>div{width:min(980px,90%);margin:auto;padding:clamp(54px,7vw,100px) 0}
+h1,h2,p{margin:0 0 .85em}
+h1{font:italic 900 clamp(44px,6vw,84px)/1.08 Impact,"Arial Narrow",sans-serif;text-transform:uppercase;max-width:60%;margin-bottom:.28em}
+header p{max-width:43%;text-wrap:balance}
+a{color:#7dfcde;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,summary:hover{color:white}
+li+li{margin-top:.64em}
+ol{padding-left:1.55em}
+li{padding-left:.2em}
+nav a,.guide a{overflow-wrap:anywhere}
+header{background-color:#040b13}
+header p{color:#f9fbff;text-shadow:0 1px 5px #020617}
+.guide .hint{color:#b4cad9}
+.guide code{white-space:normal}
+.intro+.intro{margin-top:-.6em}
+footer nav{font-size:.92em}
+footer p{max-width:70ch}
+@media(min-width:681px) and (max-width:940px){header p{max-width:50%}header>div{padding-block:46px}}
+
+.play{display:inline-block;margin-top:8px;color:#021518;background:#72f9e3;padding:11px 22px;text-decoration:none;font-weight:650;border-radius:4px}
+.play:hover{color:#030914;background:white}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.2;margin-top:1.25em}
+.intro{max-width:76ch;color:#c5d5e0;margin-bottom:26px}
+code,.path{color:#94f3db;font: .94em/1.5 Consolas,monospace;overflow-wrap:anywhere}
+details{border-top:1px solid #26404b}
+details:last-of-type{border-bottom:1px solid #26404b}
+summary{display:flex;align-items:baseline;gap:1em;font-size:1.12em;font-weight:630;line-height:1.3;cursor:pointer;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary b{font:16px/1.3 Consolas,monospace;color:#75e8d4}
+summary::after{content:"+";margin-left:auto;color:#75e8d4}
+details[open] summary::after{content:"−"}
+.guide{max-width:78ch;margin-left:2.2em;color:#d4e4ee;padding-bottom:18px}
+.guide em{color:#fbaac7;font-style:normal;font-weight:600}
+nav{display:flex;gap:14px 26px;flex-wrap:wrap;margin:20px 0}
+.path{opacity:.8;font-size:14px}
+footer{padding:10px 0 34px}
+:focus-visible{outline:2px solid #fc9acf;outline-offset:3px}
+@media(max-width:680px){
+body{font-size:16px}
+header{background:linear-gradient(0deg,#040b13 0 calc(100% - 55vw),transparent calc(100% - 31vw)),url("lesson-10/result/art/room.png") 98% 0 / auto 66vw no-repeat}
+header>div{padding:56vw 0 8px}header p,h1{max-width:100%}.guide{margin-left:0}summary{gap:.65em}
+}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Глитч в Сети</h1>
+<p>Ты в комнате один. Под твоим именем открыто два сеанса. Кто стучит с той стороны экрана?</p>
+<a class="play" href="lesson-10/result/index.html">Сыграть в новеллу</a>
+</div></header>
+<main>
+
+<h2>Собери свою игру на HTML и CSS</h2>
+<p class="intro">Распакуй архив целиком. В <code>lesson-01</code> скопируй папку <code>start</code> на рабочий стол и назови копию «Моя игра». Открой свой <code>index.html</code> в редакторе и в браузере. После каждой правки сохраняй файл и обновляй страницу.</p>
+<p class="intro">В следующих уроках продолжай в «Моей игре». Если начинаешь с середины, возьми копию <code>start</code> нужного урока. Дополнительные материалы лежат рядом со <code>start</code>, а в <code>result</code> можно сверить решение.</p>
+<details id="lesson-01">
+  <summary><b>01</b><span>Первая сцена в HTML</span></summary>
+  <div class="guide">
+    <p><strong>Напиши первое сообщение, которое увидит игрок.</strong></p>
+    <p class="path">lesson-01/start/index.html</p>
+    <ol>
+      <li>Открой <code>index.html</code> из своей рабочей папки в редакторе и в браузере. Страница пока пустая. Внутри <code>section</code> есть только комментарий.</li>
+      <li>Вместо комментария напиши <code>&lt;h1&gt;Глитч в Сети&lt;/h1&gt;</code>. Под заголовком добавь четыре абзаца из <code>scene.txt</code>. Каждый заключи в теги <code>&lt;p&gt;</code> и <code>&lt;/p&gt;</code>.</li>
+      <li>Во втором абзаце выдели предупреждение. Должно получиться <code>&lt;p&gt;&lt;strong&gt;ОНИ НАШЛИ ТЕБЯ&lt;/strong&gt;&lt;/p&gt;</code>.</li>
+    </ol>
+    <p><em>Как проверить.</em> Внутри <code>h1</code> напиши «Серверная». Обнови страницу. На вкладке всё ещё написано «Глитч в Сети»? Верни исходный заголовок.</p>
+    <p class="hint"><em>Подсказка.</em> Название вкладки задаёт <code>title</code>. Заголовок на странице задаёт <code>h1</code>.</p>
+    <nav aria-label="Материалы урока 1">
+      <a href="lesson-01/start/index.html">Открыть старт</a>
+      <a href="lesson-01/scene.txt">scene.txt</a>
+      <a href="lesson-01/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-02">
+  <summary><b>02</b><span>Выбор и две концовки</span></summary>
+  <div class="guide">
+    <p><strong>Дай игроку выбраться на улицу или остаться за стеклом.</strong></p>
+    <p class="path">lesson-02/start/index.html</p>
+    <ol>
+      <li>Сделай две копии <code>index.html</code> рядом с оригиналом. Назови их <code>outside.html</code> и <code>inside.html</code>. В каждой замени содержимое <code>title</code>, <code>h1</code> и четырёх абзацев по файлу <code>endings.txt</code>.</li>
+      <li>В <code>index.html</code> после последнего абзаца перед <code>&lt;/section&gt;</code> добавь <code>&lt;nav&gt;&lt;/nav&gt;</code>. Внутри размести <code>&lt;a href="outside.html"&gt;Войти в систему&lt;/a&gt;</code> и <code>&lt;a href="inside.html"&gt;Выключить питание&lt;/a&gt;</code>.</li>
+      <li>В каждой концовке на том же месте добавь <code>nav</code> с одной ссылкой <code>&lt;a href="index.html"&gt;Начать заново&lt;/a&gt;</code>.</li>
+    </ol>
+    <p><em>Как проверить.</em> Дойди до обеих концовок и каждый раз вернись в начало по ссылке в игре. Попробуй обойтись без кнопки «Назад» в браузере.</p>
+    <p class="hint"><em>Подсказка.</em> Если оба ответа приводят в одно место, сравни адреса в <code>href</code>. Подпись ссылки можно изменить независимо от адреса.</p>
+    <nav aria-label="Материалы урока 2">
+      <a href="lesson-02/start/index.html">Открыть старт</a>
+      <a href="lesson-02/endings.txt">endings.txt</a>
+      <a href="lesson-02/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-03">
+  <summary><b>03</b><span>Один CSS для трёх страниц</span></summary>
+  <div class="guide">
+    <p><strong>Измени цвет всех четырёх ссылок в одном месте.</strong></p>
+    <p class="path">lesson-03/start/index.html</p>
+    <ol>
+      <li>Рядом с тремя страницами создай <code>style.css</code>. В каждом HTML-файле перед <code>&lt;/head&gt;</code> добавь <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</li>
+      <li>Задай цвет фона, текста и шрифт. В <code>style.css</code> напиши <code>body { margin: 0; background-color: #080d1c; color: #eef4ff; font: 18px/1.5 system-ui, sans-serif; }</code>.</li>
+      <li>После закрывающей фигурной скобки добавь отдельное правило для ссылок <code>a { color: #71ffe1; }</code>.</li>
+    </ol>
+    <p><em>Как проверить.</em> Вместо <code>#71ffe1</code> напиши <code>orange</code>. Обнови все три страницы. Две ссылки в начале игры и обе ссылки «Начать заново» должны стать оранжевыми. Верни мятный цвет.</p>
+    <p class="hint"><em>Подсказка.</em> Если одна страница осталась белой, открой её код и проверь путь в <code>href</code> у тега <code>link</code>.</p>
+    <nav aria-label="Материалы урока 3">
+      <a href="lesson-03/start/index.html">Открыть старт</a>
+      <a href="lesson-03/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-04">
+  <summary><b>04</b><span>Классы и подсказка</span></summary>
+  <div class="guide">
+    <p><strong>Выдели подсказку про стук, сохранив обычный текст рассказа.</strong></p>
+    <p class="path">lesson-04/start/index.html</p>
+    <ol>
+      <li>В <code>index.html</code> найди абзац «Два коротких удара. Пауза. Ещё один». Замени его открывающий тег на <code>&lt;p class="signal"&gt;</code>.</li>
+      <li>Под правилом для ссылок в <code>style.css</code> добавь <code>.signal { margin-top: 1em; color: #fff; font-weight: 600; }</code>. Теперь подсказка белая и полужирная.</li>
+      <li>Ниже вставь содержимое <code>typography.css</code>. Эти правила оформляют заголовки, абзацы и сообщения внутри <code>strong</code>.</li>
+      <li>Дай класс <code>signal</code> последнему абзацу в обеих концовках.</li>
+    </ol>
+    <p><em>Как проверить.</em> Обнови все три страницы. В начале игры «ОНИ НАШЛИ ТЕБЯ» выделено розовым. На каждой странице ровно одна белая полужирная подсказка.</p>
+    <p class="hint"><em>Подсказка.</em> В атрибуте <code>class</code> пиши <code>signal</code> без точки. В CSS точка перед именем класса обязательна.</p>
+    <nav aria-label="Материалы урока 4">
+      <a href="lesson-04/start/index.html">Открыть старт</a>
+      <a href="lesson-04/typography.css">typography.css</a>
+      <a href="lesson-04/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-05">
+  <summary><b>05</b><span>Фоны сцен в CSS</span></summary>
+  <div class="guide">
+    <p><strong>Подбери свою иллюстрацию для серверной и каждой концовки.</strong></p>
+    <p class="path">lesson-05/start/index.html</p>
+    <ol>
+      <li>Скопируй папку <code>art</code> из пятого урока в свою игру рядом с <code>style.css</code>. В каждой из трёх иллюстраций герой и окружение уже нарисованы вместе.</li>
+      <li>В <code>index.html</code> замени <code>&lt;body&gt;</code> на <code>&lt;body class="room"&gt;</code>. В конце <code>style.css</code> напиши <code>.room { --frame: url("art/room.png"); }</code>. Ниже вставь содержимое <code>scene.css</code>. Фон выводит правило <code>main::before</code>.</li>
+      <li>В <code>outside.html</code> задай тегу <code>body</code> класс <code>escape</code>, в <code>inside.html</code> — <code>lost</code>. Сразу после правила для комнаты добавь <code>.escape { --frame: url("art/escape.png"); }</code> и <code>.lost { --frame: url("art/lost.png"); }</code>.</li>
+    </ol>
+    <p><em>Как проверить.</em> Открой первую сцену, затем пройди оба пути. При каждом переходе меняется изображение за текстом. Все три страницы используют один файл стилей.</p>
+    <p class="hint"><em>Подсказка.</em> Если пропал фон, проверь имя класса и путь от <code>style.css</code> до картинки. Например, для комнаты нужен <code>art/room.png</code>.</p>
+    <nav aria-label="Материалы урока 5">
+      <a href="lesson-05/start/index.html">Открыть старт</a>
+      <a href="lesson-05/art/">Папка art</a>
+      <a href="lesson-05/scene.css">scene.css</a>
+      <a href="lesson-05/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-06">
+  <summary><b>06</b><span>Flexbox в CSS</span></summary>
+  <div class="guide">
+    <p><strong>Настрой расположение текста и ответов на компьютере и телефоне.</strong></p>
+    <p class="path">lesson-06/start/index.html</p>
+    <ol>
+      <li>Перенеси первое правило из <code>layout.css</code> в конец <code>style.css</code>. Оно подстраивает размер текста под ширину окна. Ниже добавь <code>main { display: flex; align-items: center; }</code>, чтобы выровнять текст по вертикали.</li>
+      <li>Поставь ссылки в ряд с помощью Flexbox. Найди их общего родителя в <code>index.html</code>. В <code>style.css</code> добавь для него <code>display: flex</code>. Сверь своё правило с <code>nav</code> в <code>layout.css</code> и перенеси остальные свойства из него. Удлини один ответ. Свойство <code>flex-wrap: wrap</code> позволяет ссылке перейти в следующий ряд.</li>
+      <li>Добавь в конец <code>style.css</code> оставшиеся блоки из <code>layout.css</code>, начиная с первого <code>@media</code>. Они подстраивают размеры и положение иллюстрации под форму окна. Верни исходный текст ответа.</li>
+    </ol>
+    <p><em>Как проверить.</em> Плавно сузь окно до ширины телефона. Иллюстрация должна оказаться сверху, а текст и оба ответа — под ней. Пройди обе концовки.</p>
+    <p class="hint"><em>Подсказка.</em> В узком окне за расположение сверху вниз отвечает <code>flex-direction: column</code> у <code>main</code>. Отступ между ссылками задаёт <code>gap</code> у <code>nav</code>.</p>
+    <nav aria-label="Материалы урока 6">
+      <a href="lesson-06/start/index.html">Открыть старт</a>
+      <a href="lesson-06/layout.css">layout.css</a>
+      <a href="lesson-06/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-07">
+  <summary><b>07</b><span>Управление мышью и клавиатурой</span></summary>
+  <div class="guide">
+    <p><strong>Сделай ссылки похожими на кнопки и покажи, какой ответ выберет Enter.</strong></p>
+    <p class="path">lesson-07/start/index.html</p>
+    <ol>
+      <li>Перенеси в конец <code>style.css</code> первые два правила из <code>buttons.css</code>. Селектор <code>nav a</code> задаёт вид всех ответов, а <code>nav a:first-child</code> выделяет первый.</li>
+      <li>Дальше перенеси правила с <code>:hover</code> и <code>:focus-visible</code>. Наведи указатель на ссылку, потом убери его и нажми Tab. При выборе с клавиатуры вокруг ответа появится белая рамка.</li>
+      <li>Вставь в конец <code>style.css</code> оба блока <code>@media</code> из <code>buttons.css</code>. Проверь, что в узком окне ссылки помещаются целиком.</li>
+    </ol>
+    <p><em>Как проверить.</em> Переведи клавиатурный фокус на «Войти в систему». Наведи мышь на «Выключить питание», не нажимая. Нажми Enter. Должна открыться страница «По эту сторону».</p>
+    <p class="hint"><em>Подсказка.</em> За клавиатурным фокусом следи по рамке. Для перехода к предыдущей ссылке нажми Shift + Tab.</p>
+    <nav aria-label="Материалы урока 7">
+      <a href="lesson-07/start/index.html">Открыть старт</a>
+      <a href="lesson-07/buttons.css">buttons.css</a>
+      <a href="lesson-07/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-08">
+  <summary><b>08</b><span>CSS-анимации</span></summary>
+  <div class="guide">
+    <p><strong>Передай движением подсказки два быстрых удара, паузу и третий удар.</strong></p>
+    <p class="path">lesson-08/start/index.html</p>
+    <ol>
+      <li>Открой <code>motion.css</code>. В блоке <code>@keyframes knock</code> найди три сдвига на 6 пикселей. Между ними надпись возвращается на место.</li>
+      <li>Если ты уже написал пробную анимацию по видео, выдели в конце <code>style.css</code> весь код этого урока, начиная с <code>@keyframes knock</code>. Вставь вместо него содержимое <code>motion.css</code>. Если пробную анимацию пропустил, просто добавь содержимое <code>motion.css</code> в конец <code>style.css</code>.</li>
+      <li>Найди у <code>.signal</code> свойство <code>animation: knock 2s 0.6s</code>. Первое время задаёт длительность движения, второе — задержку перед началом.</li>
+    </ol>
+    <p><em>Как проверить.</em> Обнови страницу. При разрешённой анимации подсказка начнёт двигаться через 0,6 секунды. Ритм должен быть заметен и без звука.</p>
+    <p class="hint"><em>Подсказка.</em> Если текст неподвижен, сравни имя анимации с именем ключевых кадров. При включённом в системе уменьшении движения текст остаётся на месте.</p>
+    <nav aria-label="Материалы урока 8">
+      <a href="lesson-08/start/index.html">Открыть старт</a>
+      <a href="lesson-08/motion.css">motion.css</a>
+      <a href="lesson-08/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-09">
+  <summary><b>09</b><span>Звук в HTML</span></summary>
+  <div class="guide">
+    <p><strong>Дай игроку послушать стук и повторить его по желанию.</strong></p>
+    <p class="path">lesson-09/start/index.html</p>
+    <ol>
+      <li>Скопируй папку <code>sound</code> из девятого урока рядом с <code>index.html</code>. Внутри должна лежать запись <code>knock.wav</code>.</li>
+      <li>В <code>index.html</code> сразу после <code>&lt;/nav&gt;</code> добавь <code>&lt;details&gt;&lt;/details&gt;</code>. Внутри сначала напиши <code>&lt;summary&gt;Послушать стук&lt;/summary&gt;</code>, затем <code>&lt;audio controls preload="metadata" src="sound/knock.wav"&gt;&lt;/audio&gt;</code>.</li>
+      <li>Скопируй правила из <code>player.css</code> в конец своего <code>style.css</code>. Обнови страницу и раскрой «Послушать стук».</li>
+    </ol>
+    <p><em>Как проверить.</em> Нажми кнопку воспроизведения. Запусти запись ещё раз и сразу перейди по ссылке «Войти в систему». На странице концовки стук прекратится.</p>
+    <p class="hint"><em>Подсказка.</em> Надпись раскрывает плеер. За кнопку воспроизведения отвечает атрибут <code>controls</code>. Для пути к файлу важна первая буква в <code>knock.wav</code>.</p>
+    <nav aria-label="Материалы урока 9">
+      <a href="lesson-09/start/index.html">Открыть старт</a>
+      <a href="lesson-09/sound/">Папка sound</a>
+      <a href="lesson-09/player.css">player.css</a>
+      <a href="lesson-09/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<details id="lesson-10">
+  <summary><b>10</b><span>Секретная концовка</span></summary>
+  <div class="guide">
+    <p><strong>Свяжи две ветки сюжета с одной загадкой и попробуй вывести обоих героев.</strong></p>
+    <p class="path">lesson-10/start/index.html</p>
+    <ol>
+      <li>Перенеси четыре файла из <code>pages</code> к своему <code>index.html</code>. В папку <code>art</code> своей игры добавь четыре картинки из <code>art</code> десятого урока. Теперь у тебя семь HTML-файлов и семь иллюстраций.</li>
+      <li>Вставь содержимое <code>backgrounds.css</code> в конец <code>style.css</code>. Открой из своей игры <code>login.html</code> и проверь, что за текстом «Чужая ладонь» видна иллюстрация.</li>
+      <li>В <code>index.html</code> измени адрес «Войти в систему» на <code>login.html</code>, а «Выключить питание» — на <code>disconnect.html</code>. Открой обе страницы из игры и сравни количество ответов.</li>
+      <li>Открой <code>login.html</code> в редакторе. Скопируй оттуда ссылку «Ответить на стук» целиком. Вставь её в <code>disconnect.html</code> после ссылки «Отключить батарею», перед <code>&lt;/nav&gt;</code>.</li>
+    </ol>
+    <p><em>Как проверить.</em> Начни с каждого из двух ответов. Один раз выбери прямой путь к концовке, затем дважды дойди до загадки и попробуй оба ритма. Всего шесть путей. Каждый финал должен возвращать в начало по ссылке «Начать заново».</p>
+    <p class="hint"><em>Подсказка.</em> Из обеих веток ссылка «Ответить на стук» ведёт на <code>echo.html</code>. Открой подсказку и вспомни, когда была пауза.</p>
+    <nav aria-label="Материалы урока 10">
+      <a href="lesson-10/start/index.html">Открыть старт</a>
+      <a href="lesson-10/pages/">Папка pages</a>
+      <a href="lesson-10/art/">Папка art</a>
+      <a href="lesson-10/backgrounds.css">backgrounds.css</a>
+      <a href="lesson-10/result/index.html">Сверить результат</a>
+    </nav>
+  </div>
+</details>
+<footer>
+<h2>А если двойник запомнит твой выбор?</h2>
+<p>Как сохранить результат и менять ход игры в зависимости от действий игрока, разберём в книге <a href="https://codeindie.ru/books/javascript">«JavaScript с нуля»</a>.</p>
+<nav aria-label="Инди Код"><a href="https://t.me/codeindie">Инди Код в Telegram</a> <a href="https://t.me/codeindiechat">Чат разработчиков</a> <a href="https://vk.com/codeindie">ВКонтакте</a> <a href="https://github.com/codeindieru/glitch-html-css">Исходники на GitHub</a></nav>
+</footer>
+</main>
+</body>
+</html>
