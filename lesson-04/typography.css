@@ -1,0 +1,43 @@
+@font-face {
+  font-family: GlitchTitle;
+  src: local("Impact");
+  font-weight: 900;
+}
+
+body {
+  --accent: #6ef9ef;
+  --warning: #ff78b6;
+  --edge: #ff4d97;
+  --size: 5.15vw;
+}
+
+h1 {
+  width: fit-content;
+  font-family: GlitchTitle, "Arial Narrow", Arial, sans-serif;
+  font-weight: 900;
+  font-size: clamp(45px, var(--size), 144px);
+  text-transform: uppercase;
+  text-wrap: balance;
+  line-height: 1.02;
+  letter-spacing: .015em;
+  word-spacing: .08em;
+  color: #fafcff;
+  transform: skew(-3deg);
+  transform-origin: bottom left;
+  text-shadow: -1px 0 #13e6ff, 1px 1px var(--edge);
+  margin-top: 0;
+  margin-left: -.035em;
+  margin-bottom: .3em;
+  overflow-wrap: anywhere;
+}
+
+p {
+  margin: .85em 0;
+  text-wrap: pretty;
+}
+
+strong {
+  font: 700 1em/1.32 "Segoe UI", Arial, sans-serif;
+  color: var(--warning);
+  letter-spacing: .025em;
+}
