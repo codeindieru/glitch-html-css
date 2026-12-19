@@ -1,27 +1,57 @@
-img {
-  align-self: flex-end;
-  max-width: 47vh;
+section {
+  font-size: clamp(17px, 1.32vw, 23px);
+}
+
+main {
+  display: flex;
+  align-items: center;
 }
 
 nav {
-  /* 1. Включи Flexbox для ряда ссылок. */
-  /* 2. Разреши перенос ссылок на следующую строку. */
+  display: flex;
+  flex-wrap: wrap;
   gap: 12px;
+  margin-top: 1.65em;
 }
 
-@media (max-width: 760px) {
-  main {
-    /* 3. Поменяй направление на колонку. */
-    justify-content: flex-start;
-    padding-top: 20px;
+@media (min-aspect-ratio: 2/1) {
+  main::before {
+    background:
+      linear-gradient(90deg, #030914 13%, #030914d4 29%, transparent 53%),
+      var(--frame) right center / auto 100% no-repeat;
   }
+}
+@media (min-width: 901px) and (max-aspect-ratio: 3/2) {
+  main::before {
+    background:
+      linear-gradient(90deg, #020611ce, #030a19a1 35%, transparent 53%),
+      var(--frame) var(--focus) / cover no-repeat;
+  }
+  section { width: 41%; margin-left: 4%; }
+}
 
+@media (max-width: 900px), (max-aspect-ratio: 6/5) {
+  main { flex-direction: column; align-items: stretch; }
+  main::before {
+    position: relative;
+    flex-shrink: 0;
+    height: min(83vw, 44svh);
+    min-height: min(60vw, 320px);
+    background:
+      linear-gradient(0deg,#030914,transparent 23%),
+      var(--frame) var(--portrait) / cover no-repeat;
+  }
   section {
-    padding: 18px;
+    width: auto;
+    margin: -1.6em 6% 0;
+    padding: 0 0 38px;
+    font-size: clamp(16px, 2.45vw, 19px);
   }
-
-  img {
-    align-self: center;
-    width: 60%;
+  h1, .room h1 {
+    font-size: clamp(34px, 10.1vw, 78px);
+    margin-bottom: .35em;
   }
+  .room h1 { font-size: clamp(38px, 12.5vw, 90px); }
+  p { margin: .68em 0; }
+  nav { gap: 10px; margin-top: 1.15em; }
 }
