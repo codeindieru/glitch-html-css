@@ -1,15 +1,27 @@
 .online {
-  background-image: url("img/login.png");
+  --frame: url("art/online.png");
+  --portrait: 95% 58%;
+  --focus: 47% 60%;
 }
 
 .offline {
-  background-image: url("img/disconnect.png");
+  --frame: url("art/offline.png");
+  --accent: #ffb56e;
+  --warning: #ff9186;
+  --edge: #f74323;
+  --portrait: 98% 20%;
 }
 
 .rhythm {
-  background-image: url("img/cyberpunk-room.png");
+  --frame: url("art/rhythm.png");
+  --portrait: 100% 30%;
 }
 
 .free {
-  background-image: url("img/login.png");
+  --frame: url("art/free.png");
+  --accent: #ffdf97;
+  --warning: #ffbc87;
+  --edge: #ff805a;
+  --portrait: 100% 50%;
+  --focus: 66% 52%;
 }
