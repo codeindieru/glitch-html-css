@@ -1,20 +1,23 @@
 # Урок 9. Звук в HTML
 
-Дай игроку самому включить и повторить стук.
+Дай игроку послушать стук и повторить его по желанию.
 
-[Старт](https://github.com/codeindieru/glitch-html-css/tree/lesson-09-start/game) · [Решение](https://github.com/codeindieru/glitch-html-css/tree/lesson-09/game) · [Скачать весь курс](https://github.com/codeindieru/glitch-html-css/releases/download/v1.0.0/glitch-html-css.zip)
+[Старт](start/) · [sound/](sound/) · [player.css](player.css) · [Решение](result/) · [Скачать весь курс](https://github.com/codeindieru/glitch-html-css/archive/refs/heads/main.zip)
 
-В распакованном архиве открой `lesson-09`. В папке `start` лежит заготовка для работы. В `result` можно сверить итог. Запись стука на GitHub лежит в [sound](https://github.com/codeindieru/glitch-html-css/tree/lesson-09/game/sound).
+Продолжай в «Моей игре». Если начинаешь с этого урока, скопируй его папку `start` и работай в копии. Дополнительные материалы лежат в `lesson-09` рядом со `start`. После каждой правки сохраняй файл и обновляй страницу.
 
 ## Попробуй
 
-1. Проверь, что в sound лежит knock.wav. Если продолжаешь свой проект, скопируй sound из старта. Файл player.css содержит правила для конца style.css.
-2. В index.html после nav добавь audio с controls. Оберни плеер в details. Первым внутри поставь summary с текстом «Послушать стук».
+1. Скопируй папку `sound` из девятого урока рядом с `index.html`. Внутри должна лежать запись `knock.wav`.
+2. В `index.html` сразу после `</nav>` добавь `<details></details>`. Внутри сначала напиши `<summary>Послушать стук</summary>`, затем `<audio controls preload="metadata" src="sound/knock.wav"></audio>`.
+3. Скопируй правила из `player.css` в конец своего `style.css`. Обнови страницу и раскрой «Послушать стук».
 
 ## Как проверить
 
-Надпись открывает плеер. Воспроизведение запускается отдельно. Перейди в другой документ во время проигрывания и проверь, что произойдёт.
+Нажми кнопку воспроизведения. Запусти запись ещё раз и сразу перейди по ссылке «Войти в систему». На странице концовки стук прекратится.
 
 ## Подсказка
 
-У плеера задай src="sound/knock.wav". Убедись, что controls находится в открывающем теге audio.
+Надпись раскрывает плеер. За кнопку воспроизведения отвечает атрибут `controls`. Для пути к файлу важна первая буква в `knock.wav`.
+
+[← Урок 8](../lesson-08/) · [Все уроки](../README.md) · [Урок 10 →](../lesson-10/)
