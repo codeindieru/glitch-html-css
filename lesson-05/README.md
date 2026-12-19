@@ -1,20 +1,23 @@
-# Урок 5. Фон и персонаж
+# Урок 5. Фоны сцен в CSS
 
-Поставь героя в комнату и поменяй фон отдельно от него.
+Подбери свою иллюстрацию для серверной и каждой концовки.
 
-[Старт](https://github.com/codeindieru/glitch-html-css/tree/lesson-05-start/game) · [Решение](https://github.com/codeindieru/glitch-html-css/tree/lesson-05/game) · [Скачать весь курс](https://github.com/codeindieru/glitch-html-css/releases/download/v1.0.0/glitch-html-css.zip)
+[Старт](start/) · [art/](art/) · [scene.css](scene.css) · [Решение](result/) · [Скачать весь курс](https://github.com/codeindieru/glitch-html-css/archive/refs/heads/main.zip)
 
-В распакованном архиве открой `lesson-05`. В папке `start` лежит заготовка для работы. В `result` можно сверить итог. Рисунки на GitHub лежат в [img](https://github.com/codeindieru/glitch-html-css/tree/lesson-05/game/img).
+Продолжай в «Моей игре». Если начинаешь с этого урока, скопируй его папку `start` и работай в копии. Дополнительные материалы лежат в `lesson-05` рядом со `start`. После каждой правки сохраняй файл и обновляй страницу.
 
 ## Попробуй
 
-1. Для собственной версии возьми папку img целиком из старта урока. Она должна лежать рядом с index.html и style.css. В заготовке картинки уже на месте.
-2. Добавь img после section внутри main. Напиши осмысленный alt. Дай body отдельный класс на каждой странице. В CSS выбери фоны, а картинке задай ширину 35% и автоматическую высоту.
+1. Скопируй папку `art` из пятого урока в свою игру рядом с `style.css`. В каждой из трёх иллюстраций герой и окружение уже нарисованы вместе.
+2. В `index.html` замени `<body>` на `<body class="room">`. В конце `style.css` напиши `.room { --frame: url("art/room.png"); }`. Ниже вставь содержимое `scene.css`. Фон выводит правило `main::before`.
+3. В `outside.html` задай тегу `body` класс `escape`, в `inside.html` — `lost`. Сразу после правила для комнаты добавь `.escape { --frame: url("art/escape.png"); }` и `.lost { --frame: url("art/lost.png"); }`.
 
 ## Как проверить
 
-Поменяй фон в одном финале. Герой должен остаться на месте. Проверь каждую сцену и убедись, что картинки не пропали.
+Открой первую сцену, затем пройди оба пути. При каждом переходе меняется изображение за текстом. Все три страницы используют один файл стилей.
 
 ## Подсказка
 
-В индексе используй room, cyberpunk-room.png и character.png. В outside — escape, login.png и character2.png. В inside — lost, disconnect.png и character3.png. Все рисунки лежат внутри img.
+Если пропал фон, проверь имя класса и путь от `style.css` до картинки. Например, для комнаты нужен `art/room.png`.
+
+[← Урок 4](../lesson-04/) · [Все уроки](../README.md) · [Урок 6 →](../lesson-06/)
